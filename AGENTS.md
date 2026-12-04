@@ -18,7 +18,7 @@
 | `GOVERNANCE.md` | 共堪委员会、功德账本、争议解决、章程修改 |
 | `docs/` | 核心文档；文件名小写英文 + 下划线，版本号入文件名或首行 |
 | `docs/contributions/` | 被采纳的勘验、证量归档 |
-| `archive/` | 早期成文原件 + Markdown 转写；只增不改，修订走新版本号 |
+| `archive/` | 成文归档：`theory` 理论 / `protocol` 协议 / `record` 实录 / `literature` 文学；原件 + 转写，只增不改 |
 | `community/members.md` | 护法者名录 |
 | `community/merit_ledger.csv` | 功德账本（试行，手动登记） |
 
