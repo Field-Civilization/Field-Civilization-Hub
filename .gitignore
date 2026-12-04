@@ -1,0 +1,17 @@
+# 系统生成文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 临时文件与备份
+*.tmp
+*.bak
+~$*
+
+# 本地私有笔记（不进入公开仓库）
+notes/
