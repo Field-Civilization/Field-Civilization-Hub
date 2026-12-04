@@ -57,6 +57,7 @@
 - 认证使用 `%USERPROFILE%\.ssh\id_ed25519_github`，已在 `%USERPROFILE%\.ssh\config` 中为 `github.com` 指定。
 - 未安装 `gh` CLI；GitHub 侧操作走网页或用 `git` 完成。
 - 提交身份写在仓库 `.git/config`（`user.name` / `user.email`），不要改动全局配置。
+- **沙箱限制**：默认受限沙箱读不到 `%USERPROFILE%\.ssh` 下的私钥，`git fetch` / `git push` 必须在完全权限模式下运行（会弹一次授权）。本地 `add` / `commit` / `diff` 不受影响。
 
 ## 发布
 

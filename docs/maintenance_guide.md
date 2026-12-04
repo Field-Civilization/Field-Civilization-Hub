@@ -64,5 +64,6 @@ git push origin v1.1
 
 - **push 报 `Permission denied (publickey)`**：`%USERPROFILE%\.ssh\id_ed25519_github.pub` 未添加到 GitHub 账号（Settings → SSH and GPG keys）。
 - **push 报连不上 / 卡住**：确认走的是 SSH 地址；HTTPS 在本机网络下不可用。
+- **push 时弹出「需要授权」**：正常现象。认证私钥放在 `%USERPROFILE%\.ssh`，DSH 的受限沙箱读不到，需要允许一次「完全权限」。只影响 fetch/push，平时改文件、提交、看差异都不需要。
 - **文件全部显示被修改**：换行符问题，仓库已用 `.gitattributes` 统一，`git add --renormalize .` 后提交一次即可。
 - **换电脑**：重新生成密钥并把公钥加到 GitHub，再 `git clone git@github.com:Field-Civilization/Field-Civilization-Hub.git`。
