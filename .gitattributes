@@ -1,0 +1,14 @@
+# 统一换行与二进制识别，避免 Windows 与 Linux 之间来回改动整篇文件
+* text=auto
+
+*.md text
+*.csv text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
