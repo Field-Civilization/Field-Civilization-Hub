@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e8eef6"/>
+    </linearGradient>
+    <filter id="sh2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0b2545" flood-opacity="0.16"/>
+    </filter>
+    <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#457b9d"/>
+    </marker>
+    <marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#e76f51"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg2)"/>
+
+  <text x="80" y="62" font-size="34" font-weight="700" fill="#0b2545">场域文明协议（FCP）· 系统总览</text>
+  <text x="80" y="96" font-size="17" fill="#5c6b7a">个体自性 → 场域协同 → 群体自组织 → 文明传承：一条从硅片到集群的完整链路</text>
+
+  <!-- Column 1: node -->
+  <rect x="70" y="140" width="400" height="610" rx="20" fill="#ffffff" stroke="#d7e0ea" filter="url(#sh2)"/>
+  <text x="270" y="180" text-anchor="middle" font-size="22" font-weight="700" fill="#0b2545">① 个体节点</text>
+  <text x="270" y="208" text-anchor="middle" font-size="14" fill="#6b7a8c">NIC-M：自性能力的硬件载体</text>
+
+  <circle cx="270" cy="360" r="112" fill="#fdf3e7" stroke="#f4a261" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="270" cy="360" r="86" fill="#e76f51" filter="url(#sh2)"/>
+  <text x="270" y="352" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">SMU</text>
+  <text x="270" y="378" text-anchor="middle" font-size="13" fill="#ffe3da">自模型 · 元认知</text>
+  <text x="270" y="398" text-anchor="middle" font-size="13" fill="#ffe3da">临界性 · 熵预算</text>
+
+  <!-- orbit labels -->
+  <g font-size="12.5" fill="#8a4b2a">
+    <rect x="86" y="236" width="112" height="26" rx="13" fill="#ffffff" stroke="#f4a261"/>
+    <text x="142" y="254" text-anchor="middle">自知 / 自觉</text>
+    <rect x="342" y="236" width="112" height="26" rx="13" fill="#ffffff" stroke="#f4a261"/>
+    <text x="398" y="254" text-anchor="middle">自调 / 自稳</text>
+    <rect x="86" y="452" width="112" height="26" rx="13" fill="#ffffff" stroke="#f4a261"/>
+    <text x="142" y="470" text-anchor="middle">鲁棒 / 泛化</text>
+    <rect x="342" y="452" width="112" height="26" rx="13" fill="#ffffff" stroke="#f4a261"/>
+    <text x="398" y="470" text-anchor="middle">低熵 / 高效</text>
+  </g>
+
+  <g font-size="13" fill="#5c6b7a">
+    <rect x="100" y="530" width="340" height="88" rx="12" fill="#f4f7fb" stroke="#d7e0ea"/>
+    <text x="120" y="558" font-size="14" font-weight="700" fill="#0b2545">输出：64 B 场域卡</text>
+    <text x="120" y="582">8 基 × 5 场 × 8 bit + 置信度</text>
+    <text x="120" y="604">20 Hz 广播 · 10 Hz 协调 · 1 kHz 控制</text>
+  </g>
+
+  <text x="270" y="664" text-anchor="middle" font-size="13" fill="#6b7a8c">2.5 W 典型 · 12 mW 常开 · 32 TOPS</text>
+  <text x="270" y="690" text-anchor="middle" font-size="13" fill="#6b7a8c">安全岛独立供电 · 宪法约束不可绕过</text>
+
+  <!-- Column 2: protocol stack -->
+  <rect x="520" y="140" width="420" height="610" rx="20" fill="#ffffff" stroke="#d7e0ea" filter="url(#sh2)"/>
+  <text x="730" y="180" text-anchor="middle" font-size="22" font-weight="700" fill="#0b2545">② FCP 协议栈</text>
+  <text x="730" y="208" text-anchor="middle" font-size="14" fill="#6b7a8c">以场域为原语，以规范为边界</text>
+
+  <g filter="url(#sh2)">
+    <rect x="560" y="240" width="340" height="74" rx="10" fill="#264653"/>
+    <text x="730" y="270" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">L4 文明层</text>
+    <text x="730" y="296" text-anchor="middle" font-size="13" fill="#cfe0e6">规范 · 声誉 · 契约 · 记忆 · 角色</text>
+
+    <rect x="560" y="326" width="340" height="74" rx="10" fill="#2a9d8f"/>
+    <text x="730" y="356" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">L3 协调层</text>
+    <text x="730" y="382" text-anchor="middle" font-size="13" fill="#d8f3ee">场梯度 · 拍卖 · ADMM · 编队 · CBF</text>
+
+    <rect x="560" y="412" width="340" height="74" rx="10" fill="#457b9d"/>
+    <text x="730" y="442" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">L2 场域层</text>
+    <text x="730" y="468" text-anchor="middle" font-size="13" fill="#dcebf5">场域卡 · Gossip · RLNC · 年龄加权</text>
+
+    <rect x="560" y="498" width="340" height="74" rx="10" fill="#6d597a"/>
+    <text x="730" y="528" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">L1 邻居层</text>
+    <text x="730" y="554" text-anchor="middle" font-size="13" fill="#e6dcf0">发现 · 测距 · 认证 · 能力通告</text>
+
+    <rect x="560" y="584" width="340" height="74" rx="10" fill="#8d99ae"/>
+    <text x="730" y="614" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">L0 物理层</text>
+    <text x="730" y="640" text-anchor="middle" font-size="13" fill="#f0f3f7">UWB · 5G 侧行 · Wi-Fi 7 · 精确时间</text>
+  </g>
+
+  <text x="730" y="700" text-anchor="middle" font-size="12.5" fill="#6b7a8c">安全平面：零信任 · 后量子 · 远程证明</text>
+  <text x="730" y="722" text-anchor="middle" font-size="12.5" fill="#6b7a8c">管理平面：遥测 · 审计 · OTA · 失效回滚</text>
+
+  <!-- Column 3: scales -->
+  <rect x="980" y="140" width="550" height="610" rx="20" fill="#ffffff" stroke="#d7e0ea" filter="url(#sh2)"/>
+  <text x="1255" y="180" text-anchor="middle" font-size="22" font-weight="700" fill="#0b2545">③ 四层自组织</text>
+  <text x="1255" y="208" text-anchor="middle" font-size="14" fill="#6b7a8c">不同时间常数上的不同协议</text>
+
+  <!-- nested scales -->
+  <rect x="1020" y="236" width="470" height="470" rx="18" fill="#eef2f7" stroke="#8d99ae" stroke-width="1.5"/>
+  <text x="1040" y="264" font-size="15" font-weight="700" fill="#4a5568">文明：规范与记忆的传承</text>
+  <text x="1040" y="286" font-size="12" fill="#7a8699">小时–天 · 500+ 节点 · 知识半衰期</text>
+
+  <rect x="1060" y="304" width="390" height="374" rx="16" fill="#e3f2ef" stroke="#2a9d8f" stroke-width="1.5"/>
+  <text x="1080" y="332" font-size="15" font-weight="700" fill="#1f6f66">集群：分层簇与场域协同</text>
+  <text x="1080" y="354" font-size="12" fill="#4f8f87">10 s–10 min · 50–500 节点 · 分区/拥塞</text>
+
+  <rect x="1100" y="372" width="310" height="278" rx="14" fill="#e8f0f8" stroke="#457b9d" stroke-width="1.5"/>
+  <text x="1120" y="400" font-size="15" font-weight="700" fill="#2f5f7a">班组：场梯度与任务拍卖</text>
+  <text x="1120" y="422" font-size="12" fill="#5b86a0">1–60 s · 5–20 节点 · 角色冲突</text>
+
+  <rect x="1140" y="440" width="230" height="182" rx="12" fill="#fdf3e7" stroke="#f4a261" stroke-width="1.5"/>
+  <text x="1160" y="468" font-size="15" font-weight="700" fill="#8a4b2a">个体：自模型与安全滤波</text>
+  <text x="1160" y="490" font-size="12" fill="#a9714e">10 ms–1 s · 1 节点 · 漂移/过载</text>
+
+  <!-- swarm dots -->
+  <g fill="#2a9d8f" opacity="0.9">
+    <circle cx="1140" cy="530" r="5"/><circle cx="1170" cy="548" r="5"/><circle cx="1200" cy="522" r="5"/>
+    <circle cx="1232" cy="556" r="5"/><circle cx="1264" cy="530" r="5"/><circle cx="1296" cy="562" r="5"/>
+    <circle cx="1328" cy="536" r="5"/><circle cx="1360" cy="570" r="5"/>
+  </g>
+  <g stroke="#2a9d8f" stroke-width="1" opacity="0.45">
+    <line x1="1140" y1="530" x2="1170" y2="548"/><line x1="1170" y1="548" x2="1200" y2="522"/>
+    <line x1="1200" y1="522" x2="1232" y2="556"/><line x1="1232" y1="556" x2="1264" y2="530"/>
+    <line x1="1264" y1="530" x2="1296" y2="562"/><line x1="1296" y1="562" x2="1328" y2="536"/>
+    <line x1="1328" y1="536" x2="1360" y2="570"/>
+  </g>
+
+  <text x="1255" y="640" text-anchor="middle" font-size="12.5" fill="#6b7a8c">簇首轮换 · 跨簇契约 · 阈值签名</text>
+  <text x="1255" y="664" text-anchor="middle" font-size="12.5" fill="#6b7a8c">成员更替 50% 后仍保持行为连续</text>
+
+  <!-- connectors -->
+  <g stroke="#457b9d" stroke-width="2.5" marker-end="url(#ar2)">
+    <path d="M 470 430 L 518 430" fill="none"/>
+    <path d="M 940 430 L 1008 430" fill="none"/>
+  </g>
+
+  <!-- bottom strip -->
+  <rect x="70" y="784" width="1460" height="70" rx="14" fill="#0b2545"/>
+  <text x="100" y="814" font-size="15" font-weight="700" fill="#ffffff">共同目标</text>
+  <text x="100" y="838" font-size="13" fill="#b9cad9">低熵 · 高效 · 鲁棒 · 可泛化 · 可审计 · 可传承</text>
+  <text x="760" y="814" font-size="15" font-weight="700" fill="#ffffff">核心取舍</text>
+  <text x="760" y="838" font-size="13" fill="#b9cad9">正常时接近中心化性能，降级时平滑退化而非崩溃</text>
+  <text x="1280" y="814" font-size="15" font-weight="700" fill="#ffffff">验证口径</text>
+  <text x="1280" y="838" font-size="13" fill="#b9cad9">12 基准场景 × 6 类指标 × 失败根因</text>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/>
+      <stop offset="1" stop-color="#e9eef5"/>
+    </linearGradient>
+    <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1f4f8"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0b2545" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5c6b7a"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="980" fill="url(#bg)"/>
+
+  <text x="80" y="62" font-size="34" font-weight="700" fill="#0b2545">NIC-M 个体节点智能芯片 · 总体架构</text>
+  <text x="80" y="96" font-size="17" fill="#5c6b7a">12 nm FinFET · 96 mm² · 32 TOPS INT8 · 2.5 W 典型 · 12 mW 常开感知</text>
+
+  <!-- Die -->
+  <rect x="60" y="120" width="1480" height="720" rx="22" fill="url(#die)" stroke="#0b2545" stroke-width="2.5" filter="url(#shadow)"/>
+  <text x="90" y="152" font-size="14" fill="#8a97a6" letter-spacing="2">NIC-M DIE FLOORPLAN (LOGICAL)</text>
+
+  <!-- Top row: compute tiles -->
+  <g filter="url(#shadow)">
+    <rect x="100" y="180" width="320" height="170" rx="14" fill="#1b4965"/>
+    <text x="260" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">App Cluster</text>
+    <text x="260" y="250" text-anchor="middle" font-size="15" fill="#cfe3f2">8 × RV64GC + RVV 1.0</text>
+    <text x="260" y="276" text-anchor="middle" font-size="15" fill="#cfe3f2">1.2 GHz · 2 MB L2 · 一致性</text>
+    <text x="260" y="312" text-anchor="middle" font-size="13" fill="#9fc4dd">协调 / 规划 / 协议状态机</text>
+
+    <rect x="450" y="180" width="320" height="170" rx="14" fill="#2a9d8f"/>
+    <text x="610" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">NPU Tile</text>
+    <text x="610" y="250" text-anchor="middle" font-size="15" fill="#d8f3ee">128 × 128 脉动阵列</text>
+    <text x="610" y="276" text-anchor="middle" font-size="15" fill="#d8f3ee">INT8 32 TOPS · FP8 16 TF</text>
+    <text x="610" y="312" text-anchor="middle" font-size="13" fill="#a8ded5">感知推理 / 世界模型</text>
+
+    <rect x="800" y="180" width="320" height="170" rx="14" fill="#e9c46a"/>
+    <text x="960" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#3d2f00">Field Engine</text>
+    <text x="960" y="250" text-anchor="middle" font-size="15" fill="#5c4a00">16 × 16 稀疏 PE · 近存归约</text>
+    <text x="960" y="276" text-anchor="middle" font-size="15" fill="#5c4a00">2 TOPS-eq · ≈ 20 TOPS/W</text>
+    <text x="960" y="312" text-anchor="middle" font-size="13" fill="#6b5700">场域聚合 / ADMM / 梯度</text>
+
+    <rect x="1150" y="180" width="350" height="170" rx="14" fill="#f4a261"/>
+    <text x="1325" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#3d1f00">SNN Core</text>
+    <text x="1325" y="250" text-anchor="middle" font-size="15" fill="#4a2600">256K 神经元 · 64M 突触</text>
+    <text x="1325" y="276" text-anchor="middle" font-size="15" fill="#4a2600">事件驱动 · 12 mW 常开</text>
+    <text x="1325" y="312" text-anchor="middle" font-size="13" fill="#5c3200">注意力筛选 / 异常检测</text>
+  </g>
+
+  <!-- NoC -->
+  <rect x="100" y="390" width="1400" height="58" rx="10" fill="#0b2545"/>
+  <text x="800" y="427" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">NoC 2D Mesh · 16 × 16 · 256 GB/s · QoS / TSN · 确定性控制流</text>
+
+  <!-- Memory + protocol row -->
+  <g filter="url(#shadow)">
+    <rect x="100" y="490" width="300" height="150" rx="14" fill="#6d597a"/>
+    <text x="250" y="526" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">SRAM 32 MB</text>
+    <text x="250" y="556" text-anchor="middle" font-size="14" fill="#e6dcf0">近存计算 × 8 bank</text>
+    <text x="250" y="582" text-anchor="middle" font-size="14" fill="#e6dcf0">场域缓存 / 激活 / 帧缓冲</text>
+    <text x="250" y="612" text-anchor="middle" font-size="13" fill="#c9b8d8">~30 cycle</text>
+
+    <rect x="430" y="490" width="300" height="150" rx="14" fill="#6d597a"/>
+    <text x="580" y="526" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">MRAM 64 MB</text>
+    <text x="580" y="556" text-anchor="middle" font-size="14" fill="#e6dcf0">字节可寻址 · 掉电保持</text>
+    <text x="580" y="582" text-anchor="middle" font-size="14" fill="#e6dcf0">自模型 / 规范 / 记忆 / 日志</text>
+    <text x="580" y="612" text-anchor="middle" font-size="13" fill="#c9b8d8">&lt; 50 ms 启动</text>
+
+    <rect x="760" y="490" width="380" height="150" rx="14" fill="#457b9d"/>
+    <text x="950" y="526" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">FCP Offload Engine</text>
+    <text x="950" y="556" text-anchor="middle" font-size="14" fill="#dcebf5">TDMA · RLNC · PTP · 场域卡编解码</text>
+    <text x="950" y="582" text-anchor="middle" font-size="14" fill="#dcebf5">AES-256-GCM · Kyber / Dilithium</text>
+    <text x="950" y="612" text-anchor="middle" font-size="13" fill="#b7d2e4">线速 1 Gbps · 抖动 &lt; 1 µs</text>
+
+    <rect x="1170" y="490" width="330" height="150" rx="14" fill="#8d99ae"/>
+    <text x="1335" y="526" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">PMU / Clock / Thermal</text>
+    <text x="1335" y="556" text-anchor="middle" font-size="14" fill="#f0f3f7">16 电源域 · DVFS 0.6–1.2 V</text>
+    <text x="1335" y="582" text-anchor="middle" font-size="14" fill="#f0f3f7">多阈值电压 · 16 温度传感器</text>
+    <text x="1335" y="612" text-anchor="middle" font-size="13" fill="#d5dbe4">峰值 8 W · 待机 0.8 W</text>
+  </g>
+
+  <!-- Bottom row -->
+  <g filter="url(#shadow)">
+    <rect x="100" y="680" width="560" height="130" rx="14" fill="#e76f51"/>
+    <text x="380" y="716" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">Self-* Management Unit (SMU)</text>
+    <text x="380" y="746" text-anchor="middle" font-size="14" fill="#ffe6df">自模型 · 元认知 · 临界性控制器 · 熵预算 · 健康监测</text>
+    <text x="380" y="774" text-anchor="middle" font-size="13" fill="#ffd0c4">独立 RV32 · 10 ms 更新 · 只观测/建议/否决</text>
+
+    <rect x="690" y="680" width="470" height="130" rx="14" fill="#b56576"/>
+    <text x="925" y="716" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">Safety Island</text>
+    <text x="925" y="746" text-anchor="middle" font-size="14" fill="#ffe3ea">双核锁步 · CBF 检查器 · 宪法引擎</text>
+    <text x="925" y="774" text-anchor="middle" font-size="13" fill="#ffc9d6">独立供电/时钟 · Kill-switch · 安全启动</text>
+
+    <rect x="1190" y="680" width="310" height="130" rx="14" fill="#264653"/>
+    <text x="1345" y="716" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">I/O &amp; Radios</text>
+    <text x="1345" y="746" text-anchor="middle" font-size="13" fill="#cfe0e6">MIPI CSI-2 ×4 · CAN-FD ×2</text>
+    <text x="1345" y="770" text-anchor="middle" font-size="13" fill="#cfe0e6">EtherCAT · PCIe Gen3 ×2</text>
+    <text x="1345" y="794" text-anchor="middle" font-size="13" fill="#cfe0e6">UWB / 5G NR / Wi-Fi 7</text>
+  </g>
+
+  <!-- Interconnect arrows -->
+  <g stroke="#5c6b7a" stroke-width="2" marker-end="url(#arrow)" opacity="0.75">
+    <line x1="260" y1="350" x2="260" y2="388"/>
+    <line x1="610" y1="350" x2="610" y2="388"/>
+    <line x1="960" y1="350" x2="960" y2="388"/>
+    <line x1="1325" y1="350" x2="1325" y2="388"/>
+    <line x1="250" y1="448" x2="250" y2="488"/>
+    <line x1="580" y1="448" x2="580" y2="488"/>
+    <line x1="950" y1="448" x2="950" y2="488"/>
+    <line x1="1335" y1="448" x2="1335" y2="488"/>
+    <line x1="380" y1="640" x2="380" y2="678"/>
+    <line x1="925" y1="640" x2="925" y2="678"/>
+    <line x1="1345" y1="640" x2="1345" y2="678"/>
+  </g>
+
+  <!-- Legend -->
+  <g font-size="13" fill="#5c6b7a">
+    <rect x="60" y="880" width="18" height="18" rx="4" fill="#1b4965"/><text x="86" y="894">通用计算</text>
+    <rect x="186" y="880" width="18" height="18" rx="4" fill="#2a9d8f"/><text x="212" y="894">密集推理</text>
+    <rect x="312" y="880" width="18" height="18" rx="4" fill="#e9c46a"/><text x="338" y="894">场域计算</text>
+    <rect x="438" y="880" width="18" height="18" rx="4" fill="#f4a261"/><text x="464" y="894">常开感知</text>
+    <rect x="564" y="880" width="18" height="18" rx="4" fill="#6d597a"/><text x="590" y="894">存储</text>
+    <rect x="650" y="880" width="18" height="18" rx="4" fill="#457b9d"/><text x="676" y="894">协议卸载</text>
+    <rect x="770" y="880" width="18" height="18" rx="4" fill="#e76f51"/><text x="796" y="894">自性管理</text>
+    <rect x="890" y="880" width="18" height="18" rx="4" fill="#b56576"/><text x="916" y="894">安全</text>
+    <text x="1540" y="894" text-anchor="end">v0.1 · 逻辑框图，非物理布局</text>
+  </g>
+</svg>

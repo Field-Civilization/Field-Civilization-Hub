@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e9eff6"/>
+    </linearGradient>
+    <filter id="sh3" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0b2545" flood-opacity="0.2"/>
+    </filter>
+    <marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#457b9d"/>
+    </marker>
+  </defs>
+
+  <rect width="1500" height="980" fill="url(#bg3)"/>
+
+  <text x="70" y="60" font-size="33" font-weight="700" fill="#0b2545">自性闭环：从自模型到安全行动</text>
+  <text x="70" y="94" font-size="16" fill="#5c6b7a">九项能力不是九个模块，而是一个带四道治理边界的预测—行动闭环</text>
+
+  <!-- loop arrows -->
+  <g fill="none" stroke="#457b9d" stroke-width="3" marker-end="url(#ar4)" opacity="0.85">
+    <path d="M 810 236 C 890 250, 940 292, 962 330"/>
+    <path d="M 972 388 C 982 440, 982 500, 970 550"/>
+    <path d="M 902 642 C 850 690, 800 710, 748 712"/>
+    <path d="M 690 712 C 640 710, 590 690, 540 646"/>
+    <path d="M 528 550 C 518 500, 518 440, 528 390"/>
+    <path d="M 540 332 C 590 292, 650 250, 700 238"/>
+  </g>
+
+  <!-- arc labels -->
+  <g font-size="12.5" fill="#5b7a94">
+    <text x="915" y="262" text-anchor="middle">预测误差</text>
+    <text x="1012" y="470" text-anchor="middle">置信度 / OOD</text>
+    <text x="880" y="692" text-anchor="middle">期望自由能</text>
+    <text x="560" y="700" text-anchor="middle">控制量</text>
+    <text x="478" y="470" text-anchor="middle">状态变化</text>
+    <text x="585" y="262" text-anchor="middle">观测</text>
+  </g>
+
+  <!-- nodes -->
+  <g filter="url(#sh3)">
+    <circle cx="750" cy="230" r="66" fill="#457b9d"/>
+    <text x="750" y="224" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">感知</text>
+    <text x="750" y="248" text-anchor="middle" font-size="12" fill="#dcebf5">多模态 / 事件</text>
+
+    <circle cx="958" cy="350" r="66" fill="#2a9d8f"/>
+    <text x="958" y="344" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">自模型</text>
+    <text x="958" y="368" text-anchor="middle" font-size="12" fill="#d8f3ee">身体 / 认知</text>
+
+    <circle cx="958" cy="590" r="66" fill="#e9c46a"/>
+    <text x="958" y="584" text-anchor="middle" font-size="20" font-weight="700" fill="#3d2f00">元认知</text>
+    <text x="958" y="608" text-anchor="middle" font-size="12" fill="#5c4a00">校准 / 知止</text>
+
+    <circle cx="750" cy="710" r="66" fill="#e76f51"/>
+    <text x="750" y="704" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">决策</text>
+    <text x="750" y="728" text-anchor="middle" font-size="12" fill="#ffe3da">主动推断 / 规划</text>
+
+    <circle cx="542" cy="590" r="66" fill="#6d597a"/>
+    <text x="542" y="584" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">行动</text>
+    <text x="542" y="608" text-anchor="middle" font-size="12" fill="#e6dcf0">控制 / 通信</text>
+
+    <circle cx="542" cy="350" r="66" fill="#264653"/>
+    <text x="542" y="344" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">环境</text>
+    <text x="542" y="368" text-anchor="middle" font-size="12" fill="#cfe0e6">任务 / 他者 / 扰动</text>
+  </g>
+
+  <!-- center -->
+  <circle cx="750" cy="470" r="138" fill="#0b2545" filter="url(#sh3)"/>
+  <text x="750" y="430" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">SMU</text>
+  <text x="750" y="458" text-anchor="middle" font-size="15" fill="#b9cad9">自性管理单元</text>
+  <line x1="670" y1="474" x2="830" y2="474" stroke="#457b9d" stroke-width="1.5"/>
+  <text x="750" y="500" text-anchor="middle" font-size="13" fill="#dbe7f2">独立 RV32 · 10 ms</text>
+  <text x="750" y="522" text-anchor="middle" font-size="13" fill="#dbe7f2">只观测 / 建议 / 否决</text>
+  <text x="750" y="552" text-anchor="middle" font-size="12" fill="#8fb3cc">不参与任务计算</text>
+
+  <!-- governors -->
+  <g filter="url(#sh3)">
+    <rect x="80" y="150" width="280" height="104" rx="14" fill="#ffffff" stroke="#2a9d8f" stroke-width="2"/>
+    <text x="104" y="184" font-size="17" font-weight="700" fill="#1f6f66">临界性控制器</text>
+    <text x="104" y="210" font-size="13" fill="#4f8f87">分支比 σ → 1.0</text>
+    <text x="104" y="232" font-size="13" fill="#4f8f87">动态范围最大，传播可控</text>
+
+    <rect x="1140" y="150" width="280" height="104" rx="14" fill="#ffffff" stroke="#e9c46a" stroke-width="2"/>
+    <text x="1164" y="184" font-size="17" font-weight="700" fill="#8a6d00">熵预算管理器</text>
+    <text x="1164" y="210" font-size="13" fill="#9c7c00">H_target = H_task + ε</text>
+    <text x="1164" y="232" font-size="13" fill="#9c7c00">约束探索与协商开销</text>
+
+    <rect x="80" y="716" width="280" height="104" rx="14" fill="#ffffff" stroke="#457b9d" stroke-width="2"/>
+    <text x="104" y="750" font-size="17" font-weight="700" fill="#2f5f7a">降级阶梯</text>
+    <text x="104" y="776" font-size="13" fill="#5b86a0">L0 正常 → L5 失效安全</text>
+    <text x="104" y="798" font-size="13" fill="#5b86a0">切换时 Lyapunov 不增</text>
+
+    <rect x="1140" y="716" width="280" height="104" rx="14" fill="#ffffff" stroke="#b56576" stroke-width="2"/>
+    <text x="1164" y="750" font-size="17" font-weight="700" fill="#8c3f52">安全岛</text>
+    <text x="1164" y="776" font-size="13" fill="#a85a6b">CBF 最后一票否决</text>
+    <text x="1164" y="798" font-size="13" fill="#a85a6b">独立供电 · Kill-switch</text>
+  </g>
+
+  <!-- outer dashed ring -->
+  <circle cx="750" cy="470" r="290" fill="none" stroke="#8d99ae" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.55"/>
+
+  <!-- metrics strip -->
+  <rect x="70" y="856" width="1360" height="86" rx="14" fill="#ffffff" stroke="#d7e0ea" filter="url(#sh3)"/>
+  <text x="96" y="886" font-size="15" font-weight="700" fill="#0b2545">可测指标</text>
+  <g font-size="13" fill="#5c6b7a">
+    <text x="96" y="916">自模型 RMSE ≤ 8%</text>
+    <text x="340" y="916">ECE ≤ 0.05</text>
+    <text x="520" y="916">调节时间 ≤ 2 s</text>
+    <text x="720" y="916">恢复时间 ≤ 3 s</text>
+    <text x="910" y="916">30% 损失保持 ≥ 85%</text>
+    <text x="1140" y="916">决策能量 ≤ 1 mJ</text>
+  </g>
+</svg>
